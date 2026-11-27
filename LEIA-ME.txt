@@ -1,0 +1,20 @@
+LOJA DUARTE MOTOS COM PAINEL PARA CONECTAR O GATEWAY
+
+REQUISITOS: hospedagem com PHP 7.4+ (com SQLite e cURL) e HTTPS. A maioria das hospedagens comuns serve (Hostinger, Hostgator, Locaweb...).
+Não funciona em Netlify/GitHub Pages (não rodam PHP).
+
+PASSO A PASSO
+1) Envie TODOS os arquivos para a pasta public_html (ou a pasta do domínio).
+2) Abra seusite.com.br/admin.php e CRIE A SENHA na hora (o primeiro a abrir cria a senha, então faça isso logo após subir).
+3) Aba "Gateway": escolha Mercado Pago ou Asaas, cole a chave, salve e clique em "Testar agora".
+4) Aba "Serviços": ajuste os preços (os que vêm prontos são EXEMPLOS).
+5) Aba "Loja": confira WhatsApp, Instagram e endereço.
+6) Faça uma compra de teste. Mercado Pago: use as credenciais de teste primeiro. Asaas: escolha "Sandbox".
+
+A aba "Pedidos" mostra quem comprou, o WhatsApp do cliente e o status.
+Mercado Pago confirma o pagamento sozinho (webhook). Asaas e modo link: confira no painel do gateway e use "Marcar como pago".
+
+SEGURANÇA
+- As chaves ficam salvas no servidor, na pasta data/ (bloqueada para acesso pelo navegador). Nunca apague nem compartilhe essa pasta.
+- Faça backup da pasta data/ de tempos em tempos.
+- Use sempre HTTPS.
